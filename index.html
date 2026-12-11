@@ -130,7 +130,7 @@
         <button class="btn" id="saveBtn">SALVA</button>
       </div>
       <div class="msg" id="saveMsg"></div>
-      <a class="btn presave hidden" id="presaveBtn" href="https://distrokid.com/hyperfollow/ciddu/konbini" target="_blank" rel="noopener">PRE-SALVA KONBINI</a>
+      <a class="btn presave hidden" id="presaveBtn" href="https://distrokid.com/hyperfollow/ciddu/konbini" target="_blank" rel="noopener">OUT NOW 🏪</a>
       <button class="btn alt" id="againBtn">RIGIOCA</button>
     </div>
   </div>
@@ -150,7 +150,7 @@
       <span class="aptime" id="apTime">0:00</span>
     </div>
     <div class="note" id="songNote">konbini out <span class="num">_</span> dicembre 🏪</div>
-    <a class="presave-sm" href="https://distrokid.com/hyperfollow/ciddu/konbini" target="_blank" rel="noopener">PRE-SALVA SU SPOTIFY ↗</a>
+    <a class="presave-sm" href="https://distrokid.com/hyperfollow/ciddu/konbini" target="_blank" rel="noopener">OUT NOW ↗</a>
     <!-- SPOTIFY: dopo il 3/12 incolla qui l'embed del pezzo -->
     <div class="spotify" id="spotify"></div>
   </section>
@@ -615,7 +615,7 @@
       });
       if (!res.ok) throw new Error(res.status);
       saved = true; myEntry = {nickname, score: st.score}; track('save'); store.set('konbini_nick', nickname);
-      saveMsg.textContent = 'Salvato! Ora pre-salva il pezzo:'; document.getElementById('presaveBtn').classList.remove('hidden'); loadBoard();
+      saveMsg.textContent = 'Salvato! KONBINI è fuori:'; document.getElementById('presaveBtn').classList.remove('hidden'); loadBoard();
     } catch(e){
       saveBtn.disabled = false; saveMsg.textContent = 'Errore nel salvataggio, riprova.';
     }
